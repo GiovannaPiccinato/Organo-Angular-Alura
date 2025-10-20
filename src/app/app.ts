@@ -1,9 +1,13 @@
 import { Component, signal } from '@angular/core';
 import { RouterOutlet } from '@angular/router';
+import { Cabecalho } from './components/cabecalho/cabecalho';
+import { Rodape } from './components/rodape/rodape';
+import { ListaLivros } from './components/lista-livros/lista-livros';
+import { GeneroLiterario } from './components/genero-literario/genero-literario';
 
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet],
+  imports: [RouterOutlet, Cabecalho,Rodape,ListaLivros, GeneroLiterario],
   templateUrl: './app.html',
   styleUrl: './app.css'
 })
